@@ -14,6 +14,12 @@ Vulnerability research by Falgun Patel. I find and responsibly disclose vulnerab
 - [CVE-2024-47379](https://nvd.nist.gov/vuln/detail/CVE-2024-47379)
 - [CVE-2024-51661](https://nvd.nist.gov/vuln/detail/CVE-2024-51661)
 - [CVE-2024-54206](https://nvd.nist.gov/vuln/detail/CVE-2024-54206)
+- [CVE-2025-63065](https://nvd.nist.gov/vuln/detail/CVE-2025-63065)
+- [CVE-2025-58981](https://nvd.nist.gov/vuln/detail/CVE-2025-58981)
+- [CVE-2025-58976](https://nvd.nist.gov/vuln/detail/CVE-2025-58976)
+- [CVE-2025-66526](https://nvd.nist.gov/vuln/detail/CVE-2025-66526)
+- [CVE-2025-62739](https://nvd.nist.gov/vuln/detail/CVE-2025-62739)
+- [CVE-2025-62149](https://nvd.nist.gov/vuln/detail/CVE-2025-62149)
 
 ## Notes
 
